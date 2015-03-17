@@ -1,6 +1,8 @@
 # Welcome
 Ultra-finance is a pure Python library & utility for real time stock data collection, analyzing and backtesting.
 
+code taken from https://code.google.com/p/ultra-finance/
+
 ## First Build
 First build is available at: http://code.google.com/p/ultra-finance/downloads/list
 Installation instruction can be found at: http://code.google.com/p/ultra-finance/wiki/BuildProcess
